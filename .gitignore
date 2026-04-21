@@ -1,0 +1,44 @@
+# ============================================================
+#  Secured Remote Desktop Controller — .gitignore
+# ============================================================
+
+# ----- Security: NEVER commit these -----
+.env
+certs/
+*.pem
+*.key
+*.crt
+
+# ----- Logs -----
+logs/
+
+# ----- Python -----
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# ----- Virtual Environment -----
+venv/
+.venv/
+env/
+
+# ----- IDE -----
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ----- OS -----
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ----- Old files -----
+S.py
+C.py

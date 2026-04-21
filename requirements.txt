@@ -1,0 +1,20 @@
+# ============================================================
+#  Secured Remote Desktop Controller — Dependencies
+# ============================================================
+
+# Cryptography
+cryptography>=41.0.0     # AES-GCM, X25519, HKDF, TLS certificates
+bcrypt>=4.0.0            # Password hashing (12-round Blowfish)
+
+# Networking & Config
+PyYAML>=6.0              # Configuration file parsing
+python-dotenv>=1.0.0     # Environment variable loading from .env
+
+# Screen Capture & Display
+opencv-python>=4.8.0     # JPEG encoding/decoding, color conversion
+numpy>=1.24.0            # Array operations for frame data
+Pillow>=10.0.0           # Image rendering in Tkinter GUI
+
+# Input Handling
+pynput>=1.7.6            # Mouse and keyboard event listeners
+pyautogui>=0.9.54        # Mouse/keyboard simulation on server

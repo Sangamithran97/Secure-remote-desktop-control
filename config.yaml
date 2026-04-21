@@ -1,0 +1,32 @@
+# ============================================================
+# Secured Remote Desktop Controller — Default Configuration
+# ============================================================
+#
+# Secrets (passwords, keys) must be set via environment
+# variables — NEVER in this file.  See .env.example.
+# ============================================================
+
+network:
+  host: "0.0.0.0"          # Server bind address (0.0.0.0 = all interfaces)
+  port: 5555                # Server port
+  server_ip: "127.0.0.1"   # Server IP (used by client to connect)
+
+security:
+  tls_cert: "certs/server.crt"   # Path to TLS server certificate
+  tls_key:  "certs/server.key"   # Path to TLS server private key
+  tls_ca:   "certs/ca.crt"       # Path to CA certificate (for client verification)
+
+auth:
+  max_attempts: 5           # Max failed login attempts before lockout
+  lockout_duration: 300     # Lockout duration in seconds (5 minutes)
+  session_timeout: 3600     # Session inactivity timeout in seconds (1 hour)
+  allowed_ips: []           # IP whitelist (empty = allow all)
+  # Example whitelist:
+  # allowed_ips:
+  #   - "192.168.1.100"
+  #   - "10.0.0.50"
+
+streaming:
+  fps: 30                   # Target frames per second
+  compression_level: 1      # zlib compression (1=fast, 9=best ratio)
+  quality: 80               # JPEG quality (1-100, higher = better quality)
